@@ -1,0 +1,14 @@
+{
+  "domain": "nexsis",
+  "name": "NexSIS (preview)",
+  "codeowners": [
+    "@purierca"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/purierca/artemis/tree/nexsis-preview",
+  "issue_tracker": "https://github.com/purierca/artemis/issues",
+  "iot_class": "cloud_polling",
+  "integration_type": "service",
+  "requirements": [],
+  "version": "0.1.0-alpha.1"
+}

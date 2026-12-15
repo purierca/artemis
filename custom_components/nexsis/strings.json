@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "NexSIS preview",
+        "description": "Choose notifications or an explicitly authorized read-only data provider. This integration is not a dispatch channel.",
+        "data": {
+          "mode": "Data source"
+        }
+      },
+      "notification": {
+        "title": "Android notifications",
+        "description": "Enable Last notification and allow NexSIS in the Android Companion app. Select that sensor.",
+        "data": {
+          "source_sensor": "Last notification sensor"
+        }
+      },
+      "bridge": {
+        "title": "Authorized bridge",
+        "description": "This is a proposed JSON contract, not an official NexSIS endpoint. Enter only a separately authorized HTTPS provider and its dedicated token.",
+        "data": {
+          "url": "HTTPS snapshot URL",
+          "token": "Provider bearer token",
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter a valid HTTPS URL without embedded credentials or query parameters.",
+      "invalid_auth": "Provider authentication refused.",
+      "cannot_connect": "Provider unavailable or invalid/stale snapshot."
+    },
+    "abort": {
+      "already_configured": "This source is already configured."
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "notification": "Android notifications (live)",
+        "bridge": "Authorized read-only bridge (requires approved provider)"
+      }
+    }
+  }
+}

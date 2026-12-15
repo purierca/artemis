@@ -1,0 +1,12 @@
+"""Constants for the unofficial NexSIS preview."""
+
+DOMAIN = "nexsis"
+PACKAGE = "bio.aum.opsready.nexsis"
+MODE_NOTIFICATION = "notification"
+MODE_BRIDGE = "bridge"
+EVENT_NOTIFICATION = "nexsis_notification"
+CONF_MODE = "mode"
+CONF_SOURCE = "source_sensor"
+CONF_URL = "url"
+CONF_TOKEN = "token"
+CONF_INTERVAL = "scan_interval"
